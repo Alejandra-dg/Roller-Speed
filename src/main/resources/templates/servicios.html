@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios - RollerSpeed</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+<body>
+<div th:insert="layout :: navbar"></div>
+<section class="content">
+    <h1>Servicios</h1>
+    <p>Ofrecemos los siguientes servicios:</p>
+    <ul>
+        <li>Clases de patinaje para niños, jóvenes y adultos.</li>
+        <li>Alquiler y venta de equipos profesionales.</li>
+        <li>Entrenamientos personalizados y coaching.</li>
+        <li>Organización de competencias y exhibiciones.</li>
+    </ul>
+    <p class="meta">Actualizado: <span th:text="${#dates.format(#dates.createNow(),'dd MMMM yyyy')}">01 Enero 2026</span></p>
+</section>
+</body>
+</html>

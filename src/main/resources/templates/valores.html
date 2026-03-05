@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Valores - RollerSpeed</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+<body>
+<div th:insert="layout :: navbar"></div>
+<section class="content">
+    <h1>Valores</h1>
+    <ul>
+        <li>Pasión por el deporte y la vida activa.</li>
+        <li>Respeto y seguridad para todos los participantes.</li>
+        <li>Trabajo en equipo y apoyo comunitario.</li>
+        <li>Innovación en actividades y formación.</li>
+        <li>Calidad y compromiso con nuestros usuarios.</li>
+    </ul>
+    <p class="meta">Actualizado: <span th:text="${#dates.format(#dates.createNow(),'dd MMMM yyyy')}">01 Enero 2026</span></p>
+</section>
+</body>
+</html>

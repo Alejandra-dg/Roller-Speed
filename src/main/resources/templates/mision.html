@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Misión - RollerSpeed</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+<body>
+<div th:insert="layout :: navbar"></div>
+<section class="content">
+    <h1>Misión</h1>
+    <p>En RollerSpeed nos dedicamos a fomentar la pasión por el patinaje y el deporte, ofreciendo
+       espacios seguros y eventos educativos para la comunidad. Buscamos inspirar y apoyar
+       a patinadores de todas las edades para que desarrollen su talento y disfruten del movimiento.</p>
+    <p class="meta">Actualizado: <span th:text="${#dates.format(#dates.createNow(),'dd MMMM yyyy')}">01 Enero 2026</span></p>
+</section>
+</body>
+</html>

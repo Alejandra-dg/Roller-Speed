@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Visión - RollerSpeed</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+<body>
+<div th:insert="layout :: navbar"></div>
+<section class="content">
+    <h1>Visión</h1>
+    <p>Visualizamos un futuro donde RollerSpeed sea reconocido nacionalmente como el punto
+       de encuentro para los amantes del patinaje, promoviendo salud, comunidad y excelencia
+       en cada actividad. Aspiramos a expandir nuestra influencia creando programas sostenibles
+       y accesibles para todos.</p>
+    <p class="meta">Actualizado: <span th:text="${#dates.format(#dates.createNow(),'dd MMMM yyyy')}">01 Enero 2026</span></p>
+</section>
+</body>
+</html>

@@ -1,0 +1,129 @@
+/* Modern responsive styles for RollerSpeed */
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    line-height: 1.6;
+}
+
+.navbar {
+    background: radial-gradient(circle at 10% 20%, #1f1c2c, #928dab);
+    color: #fff;
+    padding: 0.75rem 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .brand {
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    width: 30px;
+    height: 24px;
+    justify-content: space-between;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 1.25rem;
+}
+
+.navbar .nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.2s ease-in-out, transform 0.2s;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: #f0a500;
+    transform: scale(1.05);
+}
+
+.nav-links.nav-visible {
+    display: flex !important;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.content {
+    background: rgba(255,255,255,0.95);
+    padding: 2.5rem;
+    margin: 2rem 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(5px);
+}
+
+.content h1 {
+    font-weight: 700;
+    color: #1f1c2c;
+    margin-bottom: 1rem;
+}
+
+.meta {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 1.5rem;
+    text-align: right;
+    font-style: italic;
+}
+
+footer {
+    background: #1f1c2c;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .nav-toggle {
+        display: flex;
+    }
+    .navbar .nav-links {
+        display: none;
+        width: 100%;
+    }
+    .navbar .nav-links li {
+        margin: 0.75rem 0;
+        text-align: center;
+    }
+}

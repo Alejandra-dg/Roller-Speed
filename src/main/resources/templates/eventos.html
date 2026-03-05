@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Eventos - RollerSpeed</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+<body>
+<div th:insert="layout :: navbar"></div>
+<section class="content">
+    <h1>Eventos de la escuela</h1>
+    <p>Puedes consultar y participar en nuestros próximos eventos:</p>
+    <ul>
+        <li>Torneo anual de velocidad: 15 de mayo</li>
+        <li>Jornada de puertas abiertas: cada primer sábado del mes</li>
+        <li>Seminarios de seguridad y técnicas: fechas variables</li>
+    </ul>
+    <p class="meta">Actualizado: <span th:text="${#dates.format(#dates.createNow(),'dd MMMM yyyy')}">01 Enero 2026</span></p>
+</section>
+</body>
+</html>
